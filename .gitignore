@@ -1,46 +1,31 @@
-# ==============================
-# Secrets / Environment Variables
-# ==============================
+# Environment variables and secrets
 .env
-backend/.env
+.env.*
+!.env.example
 
-
-# ==============================
 # Python
-# ==============================
 venv/
-backend/venv/
+.venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 
-
-# ==============================
-# Node.js / React / React Native
-# ==============================
+# Node.js
 node_modules/
+npm-debug.log*
 
-
-# ==============================
 # Expo
-# ==============================
 .expo/
-
-
-# ==============================
-# Build Files
-# ==============================
 dist/
-build/
+web-build/
 
+# Build files
+android/
+ios/
+*.apk
+*.aab
 
-# ==============================
-# VS Code
-# ==============================
-.vscode/
-
-
-# ==============================
-# Operating System Files
-# ==============================
+# OS and editor
 .DS_Store
 Thumbs.db
+.vscode/

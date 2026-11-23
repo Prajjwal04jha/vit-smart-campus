@@ -1,0 +1,401 @@
+complaint_text,category
+Wi-Fi is not working at Hostel Block 1,Wi-Fi / Network
+Wi-Fi is not working at Hostel Block 2,Wi-Fi / Network
+Wi-Fi is not working at Academic Block,Wi-Fi / Network
+Wi-Fi is not working at Library,Wi-Fi / Network
+Wi-Fi is not working at Lab Complex,Wi-Fi / Network
+Internet connection keeps disconnecting at Hostel Block 1,Wi-Fi / Network
+Internet connection keeps disconnecting at Hostel Block 2,Wi-Fi / Network
+Internet connection keeps disconnecting at Academic Block,Wi-Fi / Network
+Internet connection keeps disconnecting at Library,Wi-Fi / Network
+Internet connection keeps disconnecting at Lab Complex,Wi-Fi / Network
+Network speed is extremely slow at Hostel Block 1,Wi-Fi / Network
+Network speed is extremely slow at Hostel Block 2,Wi-Fi / Network
+Network speed is extremely slow at Academic Block,Wi-Fi / Network
+Network speed is extremely slow at Library,Wi-Fi / Network
+Network speed is extremely slow at Lab Complex,Wi-Fi / Network
+I cannot connect to the campus Wi-Fi at Hostel Block 1,Wi-Fi / Network
+I cannot connect to the campus Wi-Fi at Hostel Block 2,Wi-Fi / Network
+I cannot connect to the campus Wi-Fi at Academic Block,Wi-Fi / Network
+I cannot connect to the campus Wi-Fi at Library,Wi-Fi / Network
+I cannot connect to the campus Wi-Fi at Lab Complex,Wi-Fi / Network
+Wi-Fi authentication keeps failing at Hostel Block 1,Wi-Fi / Network
+Wi-Fi authentication keeps failing at Hostel Block 2,Wi-Fi / Network
+Wi-Fi authentication keeps failing at Academic Block,Wi-Fi / Network
+Wi-Fi authentication keeps failing at Library,Wi-Fi / Network
+Wi-Fi authentication keeps failing at Lab Complex,Wi-Fi / Network
+There is no internet access at Hostel Block 1,Wi-Fi / Network
+There is no internet access at Hostel Block 2,Wi-Fi / Network
+There is no internet access at Academic Block,Wi-Fi / Network
+There is no internet access at Library,Wi-Fi / Network
+There is no internet access at Lab Complex,Wi-Fi / Network
+The network signal is very weak at Hostel Block 1,Wi-Fi / Network
+The network signal is very weak at Hostel Block 2,Wi-Fi / Network
+The network signal is very weak at Academic Block,Wi-Fi / Network
+The network signal is very weak at Library,Wi-Fi / Network
+The network signal is very weak at Lab Complex,Wi-Fi / Network
+Campus Wi-Fi connects but websites do not load at Hostel Block 1,Wi-Fi / Network
+Campus Wi-Fi connects but websites do not load at Hostel Block 2,Wi-Fi / Network
+Campus Wi-Fi connects but websites do not load at Academic Block,Wi-Fi / Network
+Campus Wi-Fi connects but websites do not load at Library,Wi-Fi / Network
+Campus Wi-Fi connects but websites do not load at Lab Complex,Wi-Fi / Network
+Internet stops working repeatedly at Hostel Block 1,Wi-Fi / Network
+Internet stops working repeatedly at Hostel Block 2,Wi-Fi / Network
+Internet stops working repeatedly at Academic Block,Wi-Fi / Network
+Internet stops working repeatedly at Library,Wi-Fi / Network
+Internet stops working repeatedly at Lab Complex,Wi-Fi / Network
+The Wi-Fi connection is unstable at Hostel Block 1,Wi-Fi / Network
+The Wi-Fi connection is unstable at Hostel Block 2,Wi-Fi / Network
+The Wi-Fi connection is unstable at Academic Block,Wi-Fi / Network
+The Wi-Fi connection is unstable at Library,Wi-Fi / Network
+The Wi-Fi connection is unstable at Lab Complex,Wi-Fi / Network
+The lights are not working at Hostel Block 1,Electricity
+The lights are not working at Hostel Block 2,Electricity
+The lights are not working at Academic Block,Electricity
+The lights are not working at Library,Electricity
+The lights are not working at Lab Complex,Electricity
+There is a power cut at Hostel Block 1,Electricity
+There is a power cut at Hostel Block 2,Electricity
+There is a power cut at Academic Block,Electricity
+There is a power cut at Library,Electricity
+There is a power cut at Lab Complex,Electricity
+The fan is not working at Hostel Block 1,Electricity
+The fan is not working at Hostel Block 2,Electricity
+The fan is not working at Academic Block,Electricity
+The fan is not working at Library,Electricity
+The fan is not working at Lab Complex,Electricity
+A charging socket is not working at Hostel Block 1,Electricity
+A charging socket is not working at Hostel Block 2,Electricity
+A charging socket is not working at Academic Block,Electricity
+A charging socket is not working at Library,Electricity
+A charging socket is not working at Lab Complex,Electricity
+The lights keep flickering at Hostel Block 1,Electricity
+The lights keep flickering at Hostel Block 2,Electricity
+The lights keep flickering at Academic Block,Electricity
+The lights keep flickering at Library,Electricity
+The lights keep flickering at Lab Complex,Electricity
+There is no electricity supply at Hostel Block 1,Electricity
+There is no electricity supply at Hostel Block 2,Electricity
+There is no electricity supply at Academic Block,Electricity
+There is no electricity supply at Library,Electricity
+There is no electricity supply at Lab Complex,Electricity
+The power outlet is damaged at Hostel Block 1,Electricity
+The power outlet is damaged at Hostel Block 2,Electricity
+The power outlet is damaged at Academic Block,Electricity
+The power outlet is damaged at Library,Electricity
+The power outlet is damaged at Lab Complex,Electricity
+Several electrical points are dead at Hostel Block 1,Electricity
+Several electrical points are dead at Hostel Block 2,Electricity
+Several electrical points are dead at Academic Block,Electricity
+Several electrical points are dead at Library,Electricity
+Several electrical points are dead at Lab Complex,Electricity
+The ceiling fan has stopped running at Hostel Block 1,Electricity
+The ceiling fan has stopped running at Hostel Block 2,Electricity
+The ceiling fan has stopped running at Academic Block,Electricity
+The ceiling fan has stopped running at Library,Electricity
+The ceiling fan has stopped running at Lab Complex,Electricity
+Power keeps going off at Hostel Block 1,Electricity
+Power keeps going off at Hostel Block 2,Electricity
+Power keeps going off at Academic Block,Electricity
+Power keeps going off at Library,Electricity
+Power keeps going off at Lab Complex,Electricity
+There is no water supply at Hostel Block 1,Water
+There is no water supply at Hostel Block 2,Water
+There is no water supply at Academic Block,Water
+There is no water supply at Library,Water
+There is no water supply at Lab Complex,Water
+The drinking water cooler is not working at Hostel Block 1,Water
+The drinking water cooler is not working at Hostel Block 2,Water
+The drinking water cooler is not working at Academic Block,Water
+The drinking water cooler is not working at Library,Water
+The drinking water cooler is not working at Lab Complex,Water
+A tap is not working at Hostel Block 1,Water
+A tap is not working at Hostel Block 2,Water
+A tap is not working at Academic Block,Water
+A tap is not working at Library,Water
+A tap is not working at Lab Complex,Water
+Water pressure is very low at Hostel Block 1,Water
+Water pressure is very low at Hostel Block 2,Water
+Water pressure is very low at Academic Block,Water
+Water pressure is very low at Library,Water
+Water pressure is very low at Lab Complex,Water
+The water dispenser is empty at Hostel Block 1,Water
+The water dispenser is empty at Hostel Block 2,Water
+The water dispenser is empty at Academic Block,Water
+The water dispenser is empty at Library,Water
+The water dispenser is empty at Lab Complex,Water
+The drinking water tastes unusual at Hostel Block 1,Water
+The drinking water tastes unusual at Hostel Block 2,Water
+The drinking water tastes unusual at Academic Block,Water
+The drinking water tastes unusual at Library,Water
+The drinking water tastes unusual at Lab Complex,Water
+A water tap is leaking at Hostel Block 1,Water
+A water tap is leaking at Hostel Block 2,Water
+A water tap is leaking at Academic Block,Water
+A water tap is leaking at Library,Water
+A water tap is leaking at Lab Complex,Water
+There is no drinking water available at Hostel Block 1,Water
+There is no drinking water available at Hostel Block 2,Water
+There is no drinking water available at Academic Block,Water
+There is no drinking water available at Library,Water
+There is no drinking water available at Lab Complex,Water
+The water cooler is dispensing warm water at Hostel Block 1,Water
+The water cooler is dispensing warm water at Hostel Block 2,Water
+The water cooler is dispensing warm water at Academic Block,Water
+The water cooler is dispensing warm water at Library,Water
+The water cooler is dispensing warm water at Lab Complex,Water
+Water supply keeps stopping at Hostel Block 1,Water
+Water supply keeps stopping at Hostel Block 2,Water
+Water supply keeps stopping at Academic Block,Water
+Water supply keeps stopping at Library,Water
+Water supply keeps stopping at Lab Complex,Water
+Garbage has not been collected at Hostel Block 1,Cleanliness
+Garbage has not been collected at Hostel Block 2,Cleanliness
+Garbage has not been collected at Academic Block,Cleanliness
+Garbage has not been collected at Library,Cleanliness
+Garbage has not been collected at Lab Complex,Cleanliness
+The floor is very dirty at Hostel Block 1,Cleanliness
+The floor is very dirty at Hostel Block 2,Cleanliness
+The floor is very dirty at Academic Block,Cleanliness
+The floor is very dirty at Library,Cleanliness
+The floor is very dirty at Lab Complex,Cleanliness
+The washroom needs cleaning at Hostel Block 1,Cleanliness
+The washroom needs cleaning at Hostel Block 2,Cleanliness
+The washroom needs cleaning at Academic Block,Cleanliness
+The washroom needs cleaning at Library,Cleanliness
+The washroom needs cleaning at Lab Complex,Cleanliness
+Dustbins are overflowing at Hostel Block 1,Cleanliness
+Dustbins are overflowing at Hostel Block 2,Cleanliness
+Dustbins are overflowing at Academic Block,Cleanliness
+Dustbins are overflowing at Library,Cleanliness
+Dustbins are overflowing at Lab Complex,Cleanliness
+There is litter scattered around Hostel Block 1,Cleanliness
+There is litter scattered around Hostel Block 2,Cleanliness
+There is litter scattered around Academic Block,Cleanliness
+There is litter scattered around Library,Cleanliness
+There is litter scattered around Lab Complex,Cleanliness
+The area smells bad and needs cleaning at Hostel Block 1,Cleanliness
+The area smells bad and needs cleaning at Hostel Block 2,Cleanliness
+The area smells bad and needs cleaning at Academic Block,Cleanliness
+The area smells bad and needs cleaning at Library,Cleanliness
+The area smells bad and needs cleaning at Lab Complex,Cleanliness
+The corridor has not been cleaned at Hostel Block 1,Cleanliness
+The corridor has not been cleaned at Hostel Block 2,Cleanliness
+The corridor has not been cleaned at Academic Block,Cleanliness
+The corridor has not been cleaned at Library,Cleanliness
+The corridor has not been cleaned at Lab Complex,Cleanliness
+Waste is lying near Hostel Block 1,Cleanliness
+Waste is lying near Hostel Block 2,Cleanliness
+Waste is lying near Academic Block,Cleanliness
+Waste is lying near Library,Cleanliness
+Waste is lying near Lab Complex,Cleanliness
+The tables and surroundings are dirty at Hostel Block 1,Cleanliness
+The tables and surroundings are dirty at Hostel Block 2,Cleanliness
+The tables and surroundings are dirty at Academic Block,Cleanliness
+The tables and surroundings are dirty at Library,Cleanliness
+The tables and surroundings are dirty at Lab Complex,Cleanliness
+Housekeeping is required urgently at Hostel Block 1,Cleanliness
+Housekeeping is required urgently at Hostel Block 2,Cleanliness
+Housekeeping is required urgently at Academic Block,Cleanliness
+Housekeeping is required urgently at Library,Cleanliness
+Housekeeping is required urgently at Lab Complex,Cleanliness
+A chair is broken at Hostel Block 1,Infrastructure
+A chair is broken at Hostel Block 2,Infrastructure
+A chair is broken at Academic Block,Infrastructure
+A chair is broken at Library,Infrastructure
+A chair is broken at Lab Complex,Infrastructure
+The door is damaged at Hostel Block 1,Infrastructure
+The door is damaged at Hostel Block 2,Infrastructure
+The door is damaged at Academic Block,Infrastructure
+The door is damaged at Library,Infrastructure
+The door is damaged at Lab Complex,Infrastructure
+There is a pothole near Hostel Block 1,Infrastructure
+There is a pothole near Hostel Block 2,Infrastructure
+There is a pothole near Academic Block,Infrastructure
+There is a pothole near Library,Infrastructure
+There is a pothole near Lab Complex,Infrastructure
+A window is broken at Hostel Block 1,Infrastructure
+A window is broken at Hostel Block 2,Infrastructure
+A window is broken at Academic Block,Infrastructure
+A window is broken at Library,Infrastructure
+A window is broken at Lab Complex,Infrastructure
+The staircase railing is loose at Hostel Block 1,Infrastructure
+The staircase railing is loose at Hostel Block 2,Infrastructure
+The staircase railing is loose at Academic Block,Infrastructure
+The staircase railing is loose at Library,Infrastructure
+The staircase railing is loose at Lab Complex,Infrastructure
+The lift is not working at Hostel Block 1,Infrastructure
+The lift is not working at Hostel Block 2,Infrastructure
+The lift is not working at Academic Block,Infrastructure
+The lift is not working at Library,Infrastructure
+The lift is not working at Lab Complex,Infrastructure
+The wall has visible damage at Hostel Block 1,Infrastructure
+The wall has visible damage at Hostel Block 2,Infrastructure
+The wall has visible damage at Academic Block,Infrastructure
+The wall has visible damage at Library,Infrastructure
+The wall has visible damage at Lab Complex,Infrastructure
+A desk is broken at Hostel Block 1,Infrastructure
+A desk is broken at Hostel Block 2,Infrastructure
+A desk is broken at Academic Block,Infrastructure
+A desk is broken at Library,Infrastructure
+A desk is broken at Lab Complex,Infrastructure
+The pathway near Hostel Block 1 is damaged,Infrastructure
+The pathway near Hostel Block 2 is damaged,Infrastructure
+The pathway near Academic Block is damaged,Infrastructure
+The pathway near Library is damaged,Infrastructure
+The pathway near Lab Complex is damaged,Infrastructure
+The entrance gate at Hostel Block 1 needs repair,Infrastructure
+The entrance gate at Hostel Block 2 needs repair,Infrastructure
+The entrance gate at Academic Block needs repair,Infrastructure
+The entrance gate at Library needs repair,Infrastructure
+The entrance gate at Lab Complex needs repair,Infrastructure
+The classroom projector is not working at Hostel Block 1,Academic
+The classroom projector is not working at Hostel Block 2,Academic
+The classroom projector is not working at Academic Block,Academic
+The classroom projector is not working at Library,Academic
+The classroom projector is not working at Lab Complex,Academic
+The lecture timetable has not been updated for Hostel Block 1,Academic
+The lecture timetable has not been updated for Hostel Block 2,Academic
+The lecture timetable has not been updated for Academic Block,Academic
+The lecture timetable has not been updated for Library,Academic
+The lecture timetable has not been updated for Lab Complex,Academic
+The academic portal is not showing my course information at Hostel Block 1,Academic
+The academic portal is not showing my course information at Hostel Block 2,Academic
+The academic portal is not showing my course information at Academic Block,Academic
+The academic portal is not showing my course information at Library,Academic
+The academic portal is not showing my course information at Lab Complex,Academic
+Lab equipment required for class is unavailable at Hostel Block 1,Academic
+Lab equipment required for class is unavailable at Hostel Block 2,Academic
+Lab equipment required for class is unavailable at Academic Block,Academic
+Lab equipment required for class is unavailable at Library,Academic
+Lab equipment required for class is unavailable at Lab Complex,Academic
+The smart board is not working at Hostel Block 1,Academic
+The smart board is not working at Hostel Block 2,Academic
+The smart board is not working at Academic Block,Academic
+The smart board is not working at Library,Academic
+The smart board is not working at Lab Complex,Academic
+The class schedule is showing incorrect information at Hostel Block 1,Academic
+The class schedule is showing incorrect information at Hostel Block 2,Academic
+The class schedule is showing incorrect information at Academic Block,Academic
+The class schedule is showing incorrect information at Library,Academic
+The class schedule is showing incorrect information at Lab Complex,Academic
+Required academic software is not available at Hostel Block 1,Academic
+Required academic software is not available at Hostel Block 2,Academic
+Required academic software is not available at Academic Block,Academic
+Required academic software is not available at Library,Academic
+Required academic software is not available at Lab Complex,Academic
+The attendance system is not updating correctly at Hostel Block 1,Academic
+The attendance system is not updating correctly at Hostel Block 2,Academic
+The attendance system is not updating correctly at Academic Block,Academic
+The attendance system is not updating correctly at Library,Academic
+The attendance system is not updating correctly at Lab Complex,Academic
+Course material has not been uploaded for students at Hostel Block 1,Academic
+Course material has not been uploaded for students at Hostel Block 2,Academic
+Course material has not been uploaded for students at Academic Block,Academic
+Course material has not been uploaded for students at Library,Academic
+Course material has not been uploaded for students at Lab Complex,Academic
+The classroom audio system is not working at Hostel Block 1,Academic
+The classroom audio system is not working at Hostel Block 2,Academic
+The classroom audio system is not working at Academic Block,Academic
+The classroom audio system is not working at Library,Academic
+The classroom audio system is not working at Lab Complex,Academic
+My hostel room lock is not working in Hostel Block 1,Hostel Services
+My hostel room lock is not working in Hostel Block 2,Hostel Services
+My hostel room lock is not working in Academic Block,Hostel Services
+My hostel room lock is not working in Library,Hostel Services
+My hostel room lock is not working in Lab Complex,Hostel Services
+Room allocation information is incorrect for Hostel Block 1,Hostel Services
+Room allocation information is incorrect for Hostel Block 2,Hostel Services
+Room allocation information is incorrect for Academic Block,Hostel Services
+Room allocation information is incorrect for Library,Hostel Services
+Room allocation information is incorrect for Lab Complex,Hostel Services
+Hostel housekeeping service has not arrived in Hostel Block 1,Hostel Services
+Hostel housekeeping service has not arrived in Hostel Block 2,Hostel Services
+Hostel housekeeping service has not arrived in Academic Block,Hostel Services
+Hostel housekeeping service has not arrived in Library,Hostel Services
+Hostel housekeeping service has not arrived in Lab Complex,Hostel Services
+The hostel maintenance request is still pending in Hostel Block 1,Hostel Services
+The hostel maintenance request is still pending in Hostel Block 2,Hostel Services
+The hostel maintenance request is still pending in Academic Block,Hostel Services
+The hostel maintenance request is still pending in Library,Hostel Services
+The hostel maintenance request is still pending in Lab Complex,Hostel Services
+My room key issue has not been resolved in Hostel Block 1,Hostel Services
+My room key issue has not been resolved in Hostel Block 2,Hostel Services
+My room key issue has not been resolved in Academic Block,Hostel Services
+My room key issue has not been resolved in Library,Hostel Services
+My room key issue has not been resolved in Lab Complex,Hostel Services
+Hostel room furniture assigned to me is missing in Hostel Block 1,Hostel Services
+Hostel room furniture assigned to me is missing in Hostel Block 2,Hostel Services
+Hostel room furniture assigned to me is missing in Academic Block,Hostel Services
+Hostel room furniture assigned to me is missing in Library,Hostel Services
+Hostel room furniture assigned to me is missing in Lab Complex,Hostel Services
+The hostel reception service is unavailable in Hostel Block 1,Hostel Services
+The hostel reception service is unavailable in Hostel Block 2,Hostel Services
+The hostel reception service is unavailable in Academic Block,Hostel Services
+The hostel reception service is unavailable in Library,Hostel Services
+The hostel reception service is unavailable in Lab Complex,Hostel Services
+My room change request has not been processed in Hostel Block 1,Hostel Services
+My room change request has not been processed in Hostel Block 2,Hostel Services
+My room change request has not been processed in Academic Block,Hostel Services
+My room change request has not been processed in Library,Hostel Services
+My room change request has not been processed in Lab Complex,Hostel Services
+The hostel room cleaning service was missed in Hostel Block 1,Hostel Services
+The hostel room cleaning service was missed in Hostel Block 2,Hostel Services
+The hostel room cleaning service was missed in Academic Block,Hostel Services
+The hostel room cleaning service was missed in Library,Hostel Services
+The hostel room cleaning service was missed in Lab Complex,Hostel Services
+There is an issue with room allotment records in Hostel Block 1,Hostel Services
+There is an issue with room allotment records in Hostel Block 2,Hostel Services
+There is an issue with room allotment records in Academic Block,Hostel Services
+There is an issue with room allotment records in Library,Hostel Services
+There is an issue with room allotment records in Lab Complex,Hostel Services
+I found a lost ID card near Hostel Block 1,Other
+I found a lost ID card near Hostel Block 2,Other
+I found a lost ID card near Academic Block,Other
+I found a lost ID card near Library,Other
+I found a lost ID card near Lab Complex,Other
+A student has left a personal item at Hostel Block 1,Other
+A student has left a personal item at Hostel Block 2,Other
+A student has left a personal item at Academic Block,Other
+A student has left a personal item at Library,Other
+A student has left a personal item at Lab Complex,Other
+The campus notice board information is outdated at Hostel Block 1,Other
+The campus notice board information is outdated at Hostel Block 2,Other
+The campus notice board information is outdated at Academic Block,Other
+The campus notice board information is outdated at Library,Other
+The campus notice board information is outdated at Lab Complex,Other
+A directional sign is missing near Hostel Block 1,Other
+A directional sign is missing near Hostel Block 2,Other
+A directional sign is missing near Academic Block,Other
+A directional sign is missing near Library,Other
+A directional sign is missing near Lab Complex,Other
+There is an unidentified lost bag near Hostel Block 1,Other
+There is an unidentified lost bag near Hostel Block 2,Other
+There is an unidentified lost bag near Academic Block,Other
+There is an unidentified lost bag near Library,Other
+There is an unidentified lost bag near Lab Complex,Other
+The lost and found desk needs assistance for an item from Hostel Block 1,Other
+The lost and found desk needs assistance for an item from Hostel Block 2,Other
+The lost and found desk needs assistance for an item from Academic Block,Other
+The lost and found desk needs assistance for an item from Library,Other
+The lost and found desk needs assistance for an item from Lab Complex,Other
+A campus information display is showing the wrong notice at Hostel Block 1,Other
+A campus information display is showing the wrong notice at Hostel Block 2,Other
+A campus information display is showing the wrong notice at Academic Block,Other
+A campus information display is showing the wrong notice at Library,Other
+A campus information display is showing the wrong notice at Lab Complex,Other
+I found a set of keys near Hostel Block 1,Other
+I found a set of keys near Hostel Block 2,Other
+I found a set of keys near Academic Block,Other
+I found a set of keys near Library,Other
+I found a set of keys near Lab Complex,Other
+A general campus announcement is missing at Hostel Block 1,Other
+A general campus announcement is missing at Hostel Block 2,Other
+A general campus announcement is missing at Academic Block,Other
+A general campus announcement is missing at Library,Other
+A general campus announcement is missing at Lab Complex,Other
+I need help reporting a lost belonging from Hostel Block 1,Other
+I need help reporting a lost belonging from Hostel Block 2,Other
+I need help reporting a lost belonging from Academic Block,Other
+I need help reporting a lost belonging from Library,Other
+I need help reporting a lost belonging from Lab Complex,Other
